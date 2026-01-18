@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/cloud1.png</file>
+        <file>images/CloudySunFinal.png</file>
+        <file>images/FieldBG.png</file>
+        <file>images/RAIN.png</file>
+        <file>images/Sky2.jpg</file>
+        <file>images/SkyCloudy.jpg</file>
+        <file>images/SUNFinal.png</file>
+    </qresource>
+</RCC>
